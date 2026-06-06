@@ -1,0 +1,6 @@
+{
+  "name": "The Companion",
+  "description": "An elegant, reflective knowledge platform for exploring deep ideas, long-form essays, and socratic dialogue with an assumption-challenging AI companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
